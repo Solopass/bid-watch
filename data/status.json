@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T17:07:22-05:00",
+  "updated": "2026-12-09T20:09:36-05:00",
   "commbuys": {
     "status": "ok",
-    "last_success": "2026-12-08T17:07:22-05:00",
+    "last_success": "2026-12-09T20:09:36-05:00",
     "last_error": null,
-    "message": "839 open statewide; 49 covered rows kept; 43 matched a town bid",
-    "rows": 839,
-    "covered_rows": 49
+    "message": "856 open statewide; 51 covered rows kept; 44 matched a town bid",
+    "rows": 856,
+    "covered_rows": 51
   },
   "central_register": {
     "status": "skipped",
@@ -19,24 +19,24 @@
     "legal_notices": {
       "status": "ok",
       "label": "Legal notices",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
-      "message": "21 covered-town notices in the last 14 days; 12 matched an existing bid; 9 added",
-      "open_count": 7
+      "message": "24 covered-town notices in the last 14 days; stopped after 3 pages on a long query; 13 matched an existing bid; 11 added",
+      "open_count": 9
     },
     "bid_express": {
       "status": "ok",
       "label": "Bid Express",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
-      "message": "DCAMM 5; Massport 7",
-      "open_count": 12
+      "message": "DCAMM 5; Massport 8",
+      "open_count": 13
     },
     "massdevelopment": {
       "status": "error",
       "label": "MassDevelopment",
       "last_success": "2026-12-07T19:05:53-05:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "MassDevelopment RFP page had no posting headings",
       "open_count": 1
     },
@@ -44,7 +44,7 @@
       "status": "error",
       "label": "MBTA",
       "last_success": "2026-11-30T18:46:27-05:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "MBTA: robots.txt disallows https://bc.mbta.com/business_center/bidding_solicitations/current_solicitations/; MBTA: robots.txt disallows https://bc.mbta.com/business_center/bidding_solicitations/future_solicitations/",
       "open_count": 14
     },
@@ -52,7 +52,7 @@
       "status": "error",
       "label": "MSBA",
       "last_success": "2026-10-28T16:08:16-04:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "MSBA capital planning page had no estimated bid schedule",
       "open_count": 2,
       "pdf_url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2026_Board/8.26.2026/Estimated_Bid_Dates_August_2026.pdf"
@@ -60,15 +60,15 @@
     "massdot": {
       "status": "ok",
       "label": "MassDOT",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
-      "message": "1 in-range project(s)",
+      "message": "0 in-range project(s)",
       "open_count": 0
     },
     "dcr": {
       "status": "ok",
       "label": "DCR",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": "4 current construction ad(s)",
       "open_count": 3
@@ -76,7 +76,7 @@
     "mapc": {
       "status": "ok",
       "label": "MAPC",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": "4 in-range notice(s)",
       "open_count": 2
@@ -92,7 +92,7 @@
     "boston_planning": {
       "status": "ok",
       "label": "Boston Planning",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": "4 early lead(s)",
       "open_count": 13
@@ -101,7 +101,7 @@
   "towns": {
     "Framingham": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 6,
@@ -125,7 +125,7 @@
     },
     "Natick": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 3,
@@ -141,10 +141,10 @@
       ]
     },
     "Marlborough": {
-      "status": "ok",
+      "status": "error",
       "last_success": "2026-12-08T17:07:22-05:00",
-      "last_error": null,
-      "message": null,
+      "last_error": "2026-12-09T20:09:36-05:00",
+      "message": "notices: could not read robots.txt https://marlborohousing.org/robots.txt: _ssl.c:994: The handshake operation timed out",
       "open_count": 3,
       "region": "MetroWest core",
       "sources": [
@@ -158,15 +158,15 @@
         {
           "type": "notices",
           "url": "https://marlborohousing.org/Procurement",
-          "status": "ok",
-          "count": 1,
-          "message": null
+          "status": "error",
+          "count": 0,
+          "message": "could not read robots.txt https://marlborohousing.org/robots.txt: _ssl.c:994: The handshake operation timed out"
         }
       ]
     },
     "Hudson": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -183,17 +183,17 @@
     },
     "Westborough": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 1,
+      "open_count": 3,
       "region": "MetroWest core",
       "sources": [
         {
           "type": "bidnet",
           "url": "https://www.bidnetdirect.com/massachusetts/townwestborough",
           "status": "ok",
-          "count": 0,
+          "count": 1,
           "message": null
         },
         {
@@ -208,7 +208,7 @@
     "Ashland": {
       "status": "error",
       "last_success": "2026-11-30T18:46:27-05:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "notices: HTTP 403 for https://www.ashland.k12.ma.us/departments/business-office/welcome/bid-notices <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content",
       "open_count": 2,
       "region": "MetroWest core",
@@ -231,10 +231,10 @@
     },
     "Hopkinton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 3,
+      "open_count": 2,
       "region": "MetroWest core",
       "sources": [
         {
@@ -248,7 +248,7 @@
     },
     "Sudbury": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -265,7 +265,7 @@
     },
     "Wayland": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -282,7 +282,7 @@
     },
     "Southborough": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -299,7 +299,7 @@
     },
     "Holliston": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -317,7 +317,7 @@
     "Milford": {
       "status": "error",
       "last_success": "2026-11-30T18:46:27-05:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "notices: HTTP 403 for https://www.milfordpublicschools.com/departments/business-hr-office <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content",
       "open_count": 2,
       "region": "MetroWest core",
@@ -340,7 +340,7 @@
     },
     "Wellesley": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -357,7 +357,7 @@
     },
     "Weston": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -374,7 +374,7 @@
     },
     "Needham": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 4,
@@ -391,7 +391,7 @@
     },
     "Shrewsbury": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 3,
@@ -408,7 +408,7 @@
     },
     "Stow": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -425,7 +425,7 @@
     },
     "Acton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -442,7 +442,7 @@
     },
     "Concord": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -459,24 +459,24 @@
     },
     "Dover": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 2,
+      "open_count": 0,
       "region": "Next ring",
       "sources": [
         {
           "type": "civicplus",
           "url": "https://www.doverma.gov/bids.aspx",
           "status": "ok",
-          "count": 1,
+          "count": 0,
           "message": null
         }
       ]
     },
     "Sherborn": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -493,7 +493,7 @@
     },
     "Bellingham": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -510,7 +510,7 @@
     },
     "Upton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -527,7 +527,7 @@
     },
     "Grafton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -544,7 +544,7 @@
     },
     "Maynard": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -561,7 +561,7 @@
     },
     "Lincoln": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -578,7 +578,7 @@
     },
     "Mendon": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -595,7 +595,7 @@
     },
     "Medway": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -612,7 +612,7 @@
     },
     "Franklin": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 3,
@@ -629,7 +629,7 @@
     },
     "Wrentham": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -646,7 +646,7 @@
     },
     "Bedford": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -663,24 +663,24 @@
     },
     "Boxborough": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 0,
+      "open_count": 1,
       "region": "Outer ring",
       "sources": [
         {
           "type": "civicplus",
           "url": "https://www.boxborough-ma.gov/bids.aspx",
           "status": "ok",
-          "count": 0,
+          "count": 1,
           "message": null
         }
       ]
     },
     "Lexington": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -697,7 +697,7 @@
     },
     "Littleton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -714,7 +714,7 @@
     },
     "Carlisle": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -731,7 +731,7 @@
     },
     "Harvard": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -748,7 +748,7 @@
     },
     "Clinton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -765,24 +765,24 @@
     },
     "Uxbridge": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 2,
+      "open_count": 1,
       "region": "Outer ring",
       "sources": [
         {
           "type": "civicplus",
           "url": "https://www.uxbridge-ma.gov/bids.aspx",
           "status": "ok",
-          "count": 1,
+          "count": 0,
           "message": null
         }
       ]
     },
     "Sutton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -799,7 +799,7 @@
     },
     "Douglas": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -816,7 +816,7 @@
     },
     "Oxford": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -833,7 +833,7 @@
     },
     "Auburn": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -850,7 +850,7 @@
     },
     "Charlton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -867,7 +867,7 @@
     },
     "Webster": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -884,7 +884,7 @@
     },
     "Southbridge": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -901,7 +901,7 @@
     },
     "Blackstone": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -918,7 +918,7 @@
     },
     "North Attleborough": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -935,7 +935,7 @@
     },
     "Plainville": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -952,7 +952,7 @@
     },
     "Attleboro": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -969,7 +969,7 @@
     },
     "Norton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -986,7 +986,7 @@
     },
     "Seekonk": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1003,10 +1003,10 @@
     },
     "Canton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 0,
+      "open_count": 1,
       "region": "Outer ring",
       "sources": [
         {
@@ -1020,10 +1020,10 @@
     },
     "Stoughton": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 1,
+      "open_count": 2,
       "region": "Outer ring",
       "sources": [
         {
@@ -1037,10 +1037,10 @@
     },
     "Waltham": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 1,
+      "open_count": 0,
       "region": "Outer ring",
       "sources": [
         {
@@ -1054,7 +1054,7 @@
     },
     "Lincoln RI": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1071,7 +1071,7 @@
     },
     "Cumberland RI": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1088,7 +1088,7 @@
     },
     "North Smithfield": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1105,7 +1105,7 @@
     },
     "Nashua": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -1122,7 +1122,7 @@
     },
     "Hudson NH": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1139,7 +1139,7 @@
     },
     "Salem NH": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1156,7 +1156,7 @@
     },
     "Pelham": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -1173,7 +1173,7 @@
     },
     "Windham NH": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 1,
@@ -1190,7 +1190,7 @@
     },
     "Assabet Valley": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 12,
@@ -1208,7 +1208,7 @@
     "Keefe Tech": {
       "status": "error",
       "last_success": "2026-11-30T18:46:27-05:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "notices: HTTP 403 for https://www.keefetech.org/about-us/business-office <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content",
       "open_count": 2,
       "region": "MetroWest core",
@@ -1224,7 +1224,7 @@
     },
     "Lincoln-Sudbury": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1241,7 +1241,7 @@
     },
     "Algonquin Regional": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 0,
@@ -1259,7 +1259,7 @@
     "Blackstone Valley Tech": {
       "status": "error",
       "last_success": "2026-11-30T18:46:27-05:00",
-      "last_error": "2026-12-08T17:07:22-05:00",
+      "last_error": "2026-12-09T20:09:36-05:00",
       "message": "notices: HTTP 403 for https://www.valleytech.k12.ma.us/about/district/invitationtobid/ <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content",
       "open_count": 3,
       "region": "MetroWest core",
@@ -1275,7 +1275,7 @@
     },
     "Minuteman": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 2,
@@ -1292,7 +1292,7 @@
     },
     "Boston": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 31,
@@ -1309,34 +1309,34 @@
     },
     "Boston Housing": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 6,
+      "open_count": 7,
       "region": "Cities",
       "sources": [
         {
           "type": "bha",
           "url": "https://www.bostonhousing.org/en/Bid-Opportunities/Current-Bid-Opportunities.aspx",
           "status": "ok",
-          "count": 6,
+          "count": 7,
           "message": null
         }
       ]
     },
     "Worcester": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 6,
+      "open_count": 8,
       "region": "Cities",
       "sources": [
         {
           "type": "worcester",
           "url": "https://www.worcesterma.gov/finance/purchasing-bids/bids/open-bids",
           "status": "ok",
-          "count": 11,
+          "count": 7,
           "message": null
         }
       ]
@@ -1346,7 +1346,7 @@
       "last_success": null,
       "last_error": null,
       "message": "Skipped: the current bid list and the OpenGov portal answered with a human check. City of Cambridge, Cambridge Public Schools, and Cambridge Housing Authority rows on COMMBUYS are kept.",
-      "open_count": 5,
+      "open_count": 6,
       "region": "Cities",
       "sources": [
         {
@@ -1360,7 +1360,7 @@
     },
     "Somerville": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
       "open_count": 5,
@@ -1377,10 +1377,10 @@
     },
     "Quincy": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 3,
+      "open_count": 2,
       "region": "Cities",
       "sources": [
         {
@@ -1394,17 +1394,17 @@
     },
     "Lowell": {
       "status": "ok",
-      "last_success": "2026-12-08T17:07:22-05:00",
+      "last_success": "2026-12-09T20:09:36-05:00",
       "last_error": null,
       "message": null,
-      "open_count": 6,
+      "open_count": 9,
       "region": "Cities",
       "sources": [
         {
           "type": "civicplus",
           "url": "https://www.lowellma.gov/bids.aspx",
           "status": "ok",
-          "count": 1,
+          "count": 2,
           "message": null
         }
       ]
