@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:58:18-05:00",
+  "updated": "2026-12-18T11:31:10-05:00",
   "bids": [
     {
       "town": "Framingham",
@@ -22,7 +22,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -46,7 +46,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -70,7 +70,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -94,7 +94,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -118,7 +118,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -142,7 +142,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -382,7 +382,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -670,7 +670,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -790,7 +790,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -814,7 +814,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939098",
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -838,7 +838,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -862,7 +862,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1054,7 +1054,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1150,7 +1150,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1174,7 +1174,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1198,7 +1198,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939691",
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1222,7 +1222,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1448,30 +1448,6 @@
       "state": "Massachusetts",
       "source": "town",
       "kind": "open",
-      "title": "Town Building Elevator Modernization",
-      "bid_number": "IFB #27-1006",
-      "category": "Invitation for Bids (IFB)",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-17T12:00:00-05:00",
-      "url": "https://www.wayland.ma.us/bids.aspx?bidID=12",
-      "source_url": "https://www.wayland.ma.us/bids.aspx",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Wayland",
-      "region": "MetroWest core",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "town",
-      "kind": "open",
       "title": "Planned Residential Development for People with Disabilities - Disposition of 212 Cochituate Road",
       "bid_number": "RFP-1220-001-27",
       "category": "Request for Proposals (RFP)",
@@ -1514,6 +1490,30 @@
       "closed_on": "2026-12-17"
     },
     {
+      "town": "Wayland",
+      "region": "MetroWest core",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "Town Building Elevator Modernization",
+      "bid_number": "IFB #27-1006",
+      "category": "Invitation for Bids (IFB)",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-17T12:00:00-05:00",
+      "url": "https://www.wayland.ma.us/bids.aspx?bidID=12",
+      "source_url": "https://www.wayland.ma.us/bids.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
       "town": "Southborough",
       "region": "MetroWest core",
       "sector": "town",
@@ -1534,7 +1534,7 @@
       "legal_notice_url": null,
       "status": "closed",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": "2026-10-26"
     },
     {
@@ -1606,7 +1606,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1822,7 +1822,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1870,7 +1870,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -1890,11 +1890,11 @@
       "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
       "on_commbuys": "yes",
       "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-26-1344-00192-00192-135674&external=true",
-      "paper": "Wellesley Townsman, The",
-      "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=936281",
+      "paper": null,
+      "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2014,7 +2014,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=938962",
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2118,102 +2118,6 @@
       "region": "Next ring",
       "sector": "town",
       "state": "Massachusetts",
-      "source": "legal_notice",
-      "kind": "open",
-      "title": "Town of Needham Invitation for Bid (IFB) Bid # 27CSG186C Pool Opening and Closing The Town of Needham is accepting sealed bids for Pool Opening and Closing. Copies of the Invitation for Bid (IFB) package will be available beginning December",
-      "bid_number": null,
-      "category": "Hometown Weekly",
-      "trade": null,
-      "posted_date": "2026-12-17",
-      "due_date": "2026-12-17",
-      "url": "https://www.masspublicnotices.org/Details.aspx?ID=939802",
-      "source_url": "https://www.masspublicnotices.org/Search.aspx",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": "Hometown Weekly",
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Needham",
-      "region": "Next ring",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "legal_notice",
-      "kind": "open",
-      "title": "Town of Needham Invitation for Bid (IFB) Bid # 27DPW176B On-Call Masonry Services The Town of Needham is accepting sealed bids for On-Call Masonry Services. Copies of the Invitation for Bid (IFB) package will be available beginning December",
-      "bid_number": null,
-      "category": "Hometown Weekly",
-      "trade": null,
-      "posted_date": "2026-12-17",
-      "due_date": "2026-12-17",
-      "url": "https://www.masspublicnotices.org/Details.aspx?ID=939801",
-      "source_url": "https://www.masspublicnotices.org/Search.aspx",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": "Hometown Weekly",
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Needham",
-      "region": "Next ring",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "town",
-      "kind": "open",
-      "title": "Instrumental Musical Equipment (Wind & Percussion) Rental Services; IFB 28SCH001G",
-      "bid_number": "28SCH001G",
-      "category": "Bids for Commodities, Equipment & Services",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-18T10:00:00-05:00",
-      "url": "https://www.needhamma.gov/bids.aspx?bidID=1436",
-      "source_url": "https://www.needhamma.gov/bids.aspx",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1425-FD001-FD001-135305&external=true",
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Needham",
-      "region": "Next ring",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "town",
-      "kind": "open",
-      "title": "Instrumental Musical Equipment (Strings) Rental Services; IFB 27SCH142G",
-      "bid_number": "27SCH142G",
-      "category": "Bids for Commodities, Equipment & Services",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-18T10:30:00-05:00",
-      "url": "https://www.needhamma.gov/bids.aspx?bidID=1437",
-      "source_url": "https://www.needhamma.gov/bids.aspx",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1425-FD001-FD001-135300&external=true",
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Needham",
-      "region": "Next ring",
-      "sector": "town",
-      "state": "Massachusetts",
       "source": "town",
       "kind": "open",
       "title": "On Call Roof Maintenance; IFB 27DPW141B",
@@ -2230,7 +2134,55 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "Needham",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "On-Call Masonry Services IFB - 27DPW176B",
+      "bid_number": "27DPW176B",
+      "category": "Bids for Building Construction Services (Chapter 149)",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2027-01-07T10:00:00-05:00",
+      "url": "https://www.needhamma.gov/bids.aspx?bidID=1440",
+      "source_url": "https://www.needhamma.gov/bids.aspx",
+      "on_commbuys": "yes",
+      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1303-NEE08-NDM51-136329&external=true",
+      "paper": "Hometown Weekly",
+      "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939801",
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "Needham",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "Pool Opening and Closing IFB - 27CSG186C",
+      "bid_number": "27CSG186C",
+      "category": "Bids for Public Works Projects (Chapter 30 Section 39M)",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2027-01-07T10:30:00-05:00",
+      "url": "https://www.needhamma.gov/bids.aspx?bidID=1439",
+      "source_url": "https://www.needhamma.gov/bids.aspx",
+      "on_commbuys": "yes",
+      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1303-NEE12-NDM37-136330&external=true",
+      "paper": "Hometown Weekly",
+      "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939802",
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2336,6 +2288,102 @@
       "state": "Massachusetts",
       "source": "legal_notice",
       "kind": "open",
+      "title": "Town of Needham Invitation for Bid (IFB) Bid # 27CSG186C Pool Opening and Closing The Town of Needham is accepting sealed bids for Pool Opening and Closing. Copies of the Invitation for Bid (IFB) package will be available beginning December",
+      "bid_number": null,
+      "category": "Hometown Weekly",
+      "trade": null,
+      "posted_date": "2026-12-17",
+      "due_date": "2026-12-17",
+      "url": "https://www.masspublicnotices.org/Details.aspx?ID=939802",
+      "source_url": "https://www.masspublicnotices.org/Search.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": "Hometown Weekly",
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Needham",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "legal_notice",
+      "kind": "open",
+      "title": "Town of Needham Invitation for Bid (IFB) Bid # 27DPW176B On-Call Masonry Services The Town of Needham is accepting sealed bids for On-Call Masonry Services. Copies of the Invitation for Bid (IFB) package will be available beginning December",
+      "bid_number": null,
+      "category": "Hometown Weekly",
+      "trade": null,
+      "posted_date": "2026-12-17",
+      "due_date": "2026-12-17",
+      "url": "https://www.masspublicnotices.org/Details.aspx?ID=939801",
+      "source_url": "https://www.masspublicnotices.org/Search.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": "Hometown Weekly",
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Needham",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "Instrumental Musical Equipment (Wind & Percussion) Rental Services; IFB 28SCH001G",
+      "bid_number": "28SCH001G",
+      "category": "Bids for Commodities, Equipment & Services",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-18T10:00:00-05:00",
+      "url": "https://www.needhamma.gov/bids.aspx?bidID=1436",
+      "source_url": "https://www.needhamma.gov/bids.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Needham",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "Instrumental Musical Equipment (Strings) Rental Services; IFB 27SCH142G",
+      "bid_number": "27SCH142G",
+      "category": "Bids for Commodities, Equipment & Services",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-18T10:30:00-05:00",
+      "url": "https://www.needhamma.gov/bids.aspx?bidID=1437",
+      "source_url": "https://www.needhamma.gov/bids.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Needham",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "legal_notice",
+      "kind": "open",
       "title": "LEGAL NOTICE Town of Needham Invitation for Bid (IFB) Bid #27DPW141B On Call Roof Maintenance The Town of Needham is accepting sealed bids for On Call Roof Maintenance. Copies of the Invitation for Bid (IFB) package will be available beginn",
       "bid_number": null,
       "category": "Hometown Weekly",
@@ -2422,7 +2470,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2446,7 +2494,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=936707",
       "status": "open",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2470,7 +2518,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2576,12 +2624,36 @@
       "state": "Massachusetts",
       "source": "town",
       "kind": "open",
-      "title": "INVITATION FOR BID - TOWN HALL ELECTRIFICATION",
-      "bid_number": "1/6/2027 -1165",
+      "title": "Main Street Culvert Rehabilitation (near #915)",
+      "bid_number": "01/20/2027–1179",
       "category": "Bid Postings",
       "trade": null,
       "posted_date": null,
-      "due_date": "2027-01-06T12:00:00-05:00",
+      "due_date": "2027-01-20T11:00:00-05:00",
+      "url": "https://www.acton-ma.gov/bids.aspx?bidID=196",
+      "source_url": "https://www.acton-ma.gov/bids.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "Acton",
+      "region": "Next ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "INVITATION FOR BID - TOWN HALL ELECTRIFICATION",
+      "bid_number": "1/20/2027 -1165",
+      "category": "Bid Postings",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2027-01-20T12:00:00-05:00",
       "url": "https://www.acton-ma.gov/bids.aspx?bidID=195",
       "source_url": "https://www.acton-ma.gov/bids.aspx",
       "on_commbuys": "no",
@@ -2590,7 +2662,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2752,13 +2824,13 @@
       "due_date": "2027-01-11T10:00:00-05:00",
       "url": "https://www.concordma.gov/bids.aspx?bidID=218",
       "source_url": "https://www.concordma.gov/bids.aspx",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1255-IT155-LP100-135853&external=true",
+      "on_commbuys": "no",
+      "commbuys_url": null,
       "paper": null,
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2778,11 +2850,11 @@
       "source_url": "https://www.concordma.gov/bids.aspx",
       "on_commbuys": "yes",
       "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1255-LB610-LB-136285&external=true",
-      "paper": null,
-      "legal_notice_url": null,
+      "paper": "The Concord Bridge",
+      "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=940096",
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2806,7 +2878,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -2974,7 +3046,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3070,7 +3142,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3094,7 +3166,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3118,7 +3190,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3142,7 +3214,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3190,7 +3262,7 @@
       "legal_notice_url": null,
       "status": "closed",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": "2026-11-19"
     },
     {
@@ -3262,7 +3334,7 @@
       "legal_notice_url": null,
       "status": "closed",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": "2026-11-30"
     },
     {
@@ -3310,7 +3382,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3502,7 +3574,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3526,31 +3598,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Lexington",
-      "region": "Outer ring",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "town",
-      "kind": "open",
-      "title": "Main Pump Station Window and Door Replacement Project",
-      "bid_number": "27-25",
-      "category": "Purchasing",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-17T14:00:00-05:00",
-      "url": "https://www.lexingtonma.gov/bids.aspx?bidID=249",
-      "source_url": "https://www.lexingtonma.gov/bids.aspx",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1286-PRC01-PRC01-135904&external=true",
-      "paper": "Lexington Minuteman",
-      "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=936590",
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3602,6 +3650,30 @@
       "closed_on": "2026-12-10"
     },
     {
+      "town": "Lexington",
+      "region": "Outer ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "Main Pump Station Window and Door Replacement Project",
+      "bid_number": "27-25",
+      "category": "Purchasing",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-17T14:00:00-05:00",
+      "url": "https://www.lexingtonma.gov/bids.aspx?bidID=249",
+      "source_url": "https://www.lexingtonma.gov/bids.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
       "town": "Littleton",
       "region": "Outer ring",
       "sector": "town",
@@ -3622,7 +3694,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939514",
       "status": "open",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3818,6 +3890,30 @@
       "closed_on": "2026-11-07"
     },
     {
+      "town": "Douglas",
+      "region": "Outer ring",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "RFQ - Real Estate Brokerage Services",
+      "bid_number": null,
+      "category": "Town Bids",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2027-01-05T16:00:00-05:00",
+      "url": "https://www.douglas-ma.gov/bids.aspx?bidID=58",
+      "source_url": "https://www.douglas-ma.gov/bids.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
       "town": "Auburn",
       "region": "Outer ring",
       "sector": "utility",
@@ -3838,7 +3934,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -3934,7 +4030,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4054,7 +4150,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4078,7 +4174,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4102,7 +4198,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4126,7 +4222,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4150,7 +4246,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4318,7 +4414,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4342,7 +4438,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4366,7 +4462,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4390,7 +4486,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=937867",
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4558,7 +4654,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4654,7 +4750,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4678,7 +4774,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4702,7 +4798,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4942,7 +5038,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4966,7 +5062,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -4990,7 +5086,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5014,7 +5110,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5038,7 +5134,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5062,7 +5158,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5086,7 +5182,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5110,7 +5206,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5134,7 +5230,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5158,7 +5254,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5182,7 +5278,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5206,7 +5302,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5230,7 +5326,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5254,7 +5350,31 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "Assabet Valley",
+      "region": "MetroWest core",
+      "sector": "school",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
+      "title": "BID 636: Water Heaters",
+      "bid_number": "636",
+      "category": null,
+      "trade": null,
+      "posted_date": null,
+      "due_date": null,
+      "url": "https://d16k74nzx9emoe.cloudfront.net/d25a530b-17a7-4106-b13b-3e619fac4a31/Water%20Heater%20Replacements%20Legal%20Notice.pdf",
+      "source_url": "https://www.assabet.org/Do-More/HR--Business-Offices/Legal-Notices/index.html",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5278,7 +5398,7 @@
       "legal_notice_url": null,
       "status": "closed",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": "2026-10-26"
     },
     {
@@ -5398,7 +5518,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5494,7 +5614,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5542,7 +5662,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5566,7 +5686,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5590,7 +5710,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5614,7 +5734,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5638,7 +5758,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5662,7 +5782,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5686,7 +5806,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5710,7 +5830,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5734,7 +5854,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5758,7 +5878,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5782,7 +5902,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5806,7 +5926,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5830,7 +5950,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5854,7 +5974,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5878,7 +5998,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5902,7 +6022,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -5950,7 +6070,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -6118,7 +6238,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -6214,7 +6334,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -6238,7 +6358,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7264,8 +7384,8 @@
       "due_date": "2026-12-17",
       "url": "https://www.boston.gov/bid-listings/ev00018140",
       "source_url": "https://www.boston.gov/bid-listings",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1142-111-111-135312&external=true",
+      "on_commbuys": "no",
+      "commbuys_url": null,
       "paper": null,
       "legal_notice_url": null,
       "status": "closed",
@@ -7288,8 +7408,8 @@
       "due_date": "2026-12-17",
       "url": "https://www.boston.gov/bid-listings/ev00018032",
       "source_url": "https://www.boston.gov/bid-listings",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1142-111-111-135468&external=true",
+      "on_commbuys": "no",
+      "commbuys_url": null,
       "paper": null,
       "legal_notice_url": null,
       "status": "closed",
@@ -7774,7 +7894,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7798,7 +7918,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7822,7 +7942,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7846,7 +7966,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7870,7 +7990,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7894,7 +8014,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7918,7 +8038,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -7942,7 +8062,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8240,12 +8360,12 @@
       "state": "Massachusetts",
       "source": "town",
       "kind": "open",
-      "title": "Aluminum Ramps & Stair Systems / WPS",
-      "bid_number": "8869-M7",
+      "title": "Custodial Cleaning & Disinfecting Products - Services / WPS",
+      "bid_number": "CR-8873-J7",
       "category": null,
       "trade": null,
       "posted_date": null,
-      "due_date": "2026-12-17",
+      "due_date": "2026-12-23",
       "url": "https://www.worcesterma.gov/finance/purchasing-bids/bids/open-bids",
       "source_url": "https://www.worcesterma.gov/finance/purchasing-bids/bids/open-bids",
       "on_commbuys": "no",
@@ -8254,31 +8374,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Worcester",
-      "region": "Cities",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "commbuys",
-      "kind": "open",
-      "title": "Custodial Cleaning & Disinfecting Products - Services / WPS",
-      "bid_number": "BD-23-1172-PUR00-PUR01-135887",
-      "category": "City of Worcester",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-23T10:00:00-05:00",
-      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-23-1172-PUR00-PUR01-135887&external=true",
-      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-23-1172-PUR00-PUR01-135887&external=true",
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8302,7 +8398,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8326,7 +8422,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8350,7 +8446,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8374,7 +8470,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8398,7 +8494,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8422,7 +8518,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -8934,6 +9030,30 @@
       "region": "Cities",
       "sector": "town",
       "state": "Massachusetts",
+      "source": "commbuys",
+      "kind": "open",
+      "title": "Custodial Cleaning & Disinfecting Products - Services / WPS",
+      "bid_number": "BD-23-1172-PUR00-PUR01-135887",
+      "category": "City of Worcester",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-23T10:00:00-05:00",
+      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-23-1172-PUR00-PUR01-135887&external=true",
+      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
+      "on_commbuys": "yes",
+      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-23-1172-PUR00-PUR01-135887&external=true",
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Worcester",
+      "region": "Cities",
+      "sector": "town",
+      "state": "Massachusetts",
       "source": "legal_notice",
       "kind": "open",
       "title": "CITY OF WORCESTER PURCHASING DIRECTOR Sealed bids for items listed will be received on dates specified below in the Purchasing Division, Room 201, City Hall, 455 Main Street until 10:00 A.M. and at that time publicly opened and read. Bid fo",
@@ -9076,54 +9196,6 @@
     {
       "town": "Cambridge",
       "region": "Cities",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "legal_notice",
-      "kind": "open",
-      "title": "CITY OF CAMBRIDGE PURCHASING DEPARTMENT Sealed bids will be received via the City of Cambridge eProcurement portal until 11:00 AM Thursday, December 17, 2026 at which time and place they will be unsealed for furnishing the following: File N",
-      "bid_number": null,
-      "category": "Bay State Banner",
-      "trade": null,
-      "posted_date": "2026-12-03",
-      "due_date": "2026-12-17",
-      "url": "https://www.masspublicnotices.org/Details.aspx?ID=936657",
-      "source_url": "https://www.masspublicnotices.org/Search.aspx",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": "Bay State Banner",
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Cambridge",
-      "region": "Cities",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "commbuys",
-      "kind": "open",
-      "title": "COC-CIFB-FY27-31292: 51 Inman Fire Protection Sprinkler Modifications and Related Improvements",
-      "bid_number": "BD-27-1144-CAMBR-CAMBR-135161",
-      "category": "City of Cambridge",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-17T14:00:00-05:00",
-      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1144-CAMBR-CAMBR-135161&external=true",
-      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1144-CAMBR-CAMBR-135161&external=true",
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Cambridge",
-      "region": "Cities",
       "sector": "housing",
       "state": "Massachusetts",
       "source": "commbuys",
@@ -9142,7 +9214,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9166,7 +9238,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9190,7 +9262,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9214,7 +9286,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9238,7 +9310,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9262,7 +9334,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=938168",
       "status": "open",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9286,7 +9358,31 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "Cambridge",
+      "region": "Cities",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "commbuys",
+      "kind": "open",
+      "title": "COC-RWR-FY27-31334: Moore Youth Center Gymnasium Walls Lead Paint Abatement and Painting",
+      "bid_number": "BD-27-1144-CAMBR-CAMBR-136131",
+      "category": "City of Cambridge",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2027-01-14T14:00:00-05:00",
+      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1144-CAMBR-CAMBR-136131&external=true",
+      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
+      "on_commbuys": "yes",
+      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1144-CAMBR-CAMBR-136131&external=true",
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9310,7 +9406,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=938167",
       "status": "open",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9334,7 +9430,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -9894,6 +9990,30 @@
       "region": "Cities",
       "sector": "town",
       "state": "Massachusetts",
+      "source": "legal_notice",
+      "kind": "open",
+      "title": "CITY OF CAMBRIDGE PURCHASING DEPARTMENT Sealed bids will be received via the City of Cambridge eProcurement portal until 11:00 AM Thursday, December 17, 2026 at which time and place they will be unsealed for furnishing the following: File N",
+      "bid_number": null,
+      "category": "Bay State Banner",
+      "trade": null,
+      "posted_date": "2026-12-03",
+      "due_date": "2026-12-17",
+      "url": "https://www.masspublicnotices.org/Details.aspx?ID=936657",
+      "source_url": "https://www.masspublicnotices.org/Search.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": "Bay State Banner",
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Cambridge",
+      "region": "Cities",
+      "sector": "town",
+      "state": "Massachusetts",
       "source": "commbuys",
       "kind": "open",
       "title": "#31160A REBID: ACA Compliance & Reporting for the City of Cambridge 2026-2028",
@@ -9942,6 +10062,30 @@
       "region": "Cities",
       "sector": "town",
       "state": "Massachusetts",
+      "source": "commbuys",
+      "kind": "open",
+      "title": "COC-CIFB-FY27-31292: 51 Inman Fire Protection Sprinkler Modifications and Related Improvements",
+      "bid_number": "BD-27-1144-CAMBR-CAMBR-135161",
+      "category": "City of Cambridge",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-17T14:00:00-05:00",
+      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1144-CAMBR-CAMBR-135161&external=true",
+      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
+      "on_commbuys": "yes",
+      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1144-CAMBR-CAMBR-135161&external=true",
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Cambridge",
+      "region": "Cities",
+      "sector": "town",
+      "state": "Massachusetts",
       "source": "legal_notice",
       "kind": "open",
       "title": "FILE NO. COC-CIFB-FY27-31268 LEGAL NOTICE INVITATION TO BID The City of Cambridge, Massachusetts, the Awarding Authority, invites sealed bids for the project: FY27 Pump Station and Sewer and Stormwater Structures Inspection and Maintenance",
@@ -9982,7 +10126,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10006,7 +10150,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10030,7 +10174,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10054,7 +10198,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10078,7 +10222,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939681",
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10102,7 +10246,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=939680",
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10126,7 +10270,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10496,6 +10640,30 @@
       "state": "Massachusetts",
       "source": "town",
       "kind": "open",
+      "title": "Manet Avenue Seawall Improvements",
+      "bid_number": null,
+      "category": null,
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-18",
+      "url": "https://www.quincyma.gov/departments/purchasing/bid_detail_T2_R1361.php",
+      "source_url": "https://www.quincyma.gov/departments/purchasing/current_bids.php",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "Quincy",
+      "region": "Cities",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "town",
+      "kind": "open",
       "title": "RFP Installation and Removal of Holiday Lighting",
       "bid_number": null,
       "category": null,
@@ -10736,30 +10904,6 @@
       "state": "Massachusetts",
       "source": "commbuys",
       "kind": "open",
-      "title": "IFB 2026-11B ELEVATOR MAINTENANCE & REPAIR SERVICES (RE-BID)",
-      "bid_number": "BD-26-1202-COCC1-COCC1-135531",
-      "category": "Lowell Housing Authority",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-18T11:00:00-05:00",
-      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-26-1202-COCC1-COCC1-135531&external=true",
-      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
-      "on_commbuys": "yes",
-      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-26-1202-COCC1-COCC1-135531&external=true",
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Lowell",
-      "region": "Cities",
-      "sector": "housing",
-      "state": "Massachusetts",
-      "source": "commbuys",
-      "kind": "open",
       "title": "RFP 2026-7 PAYROLL SERVICES",
       "bid_number": "BD-26-1202-COCC1-COCC1-135960",
       "category": "Lowell Housing Authority",
@@ -10774,7 +10918,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10798,7 +10942,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10822,7 +10966,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10846,7 +10990,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10870,7 +11014,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10894,7 +11038,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10914,11 +11058,11 @@
       "source_url": "https://www.lowellma.gov/bids.aspx",
       "on_commbuys": "yes",
       "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-20-1151-PCH01-PCH01-135915&external=true",
-      "paper": "Sun, The",
-      "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=937860",
+      "paper": null,
+      "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10942,7 +11086,7 @@
       "legal_notice_url": "https://www.masspublicnotices.org/Details.aspx?ID=937343",
       "status": "open",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -10966,31 +11110,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "Lowell",
-      "region": "Cities",
-      "sector": "town",
-      "state": "Massachusetts",
-      "source": "legal_notice",
-      "kind": "open",
-      "title": "LOWELL HOUSING AUTHORITY REQUEST FOR PROPOSALS The Lowell Housing Authority invites proposals from qualified vendors interested in providing payroll services in accordance with the terms, conditions and specifications outlined in the Reques",
-      "bid_number": null,
-      "category": "Sun, The",
-      "trade": null,
-      "posted_date": "2026-12-03",
-      "due_date": null,
-      "url": "https://www.masspublicnotices.org/Details.aspx?ID=936513",
-      "source_url": "https://www.masspublicnotices.org/Search.aspx",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": "Sun, The",
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -11428,6 +11548,30 @@
     {
       "town": "Lowell",
       "region": "Cities",
+      "sector": "housing",
+      "state": "Massachusetts",
+      "source": "commbuys",
+      "kind": "open",
+      "title": "IFB 2026-11B ELEVATOR MAINTENANCE & REPAIR SERVICES (RE-BID)",
+      "bid_number": "BD-26-1202-COCC1-COCC1-135531",
+      "category": "Lowell Housing Authority",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-18T11:00:00-05:00",
+      "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-26-1202-COCC1-COCC1-135531&external=true",
+      "source_url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true",
+      "on_commbuys": "yes",
+      "commbuys_url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-26-1202-COCC1-COCC1-135531&external=true",
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "Lowell",
+      "region": "Cities",
       "sector": "town",
       "state": "Massachusetts",
       "source": "legal_notice",
@@ -11520,6 +11664,30 @@
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-17",
       "closed_on": "2026-11-18"
+    },
+    {
+      "town": "Lowell",
+      "region": "Cities",
+      "sector": "town",
+      "state": "Massachusetts",
+      "source": "legal_notice",
+      "kind": "open",
+      "title": "LOWELL HOUSING AUTHORITY REQUEST FOR PROPOSALS The Lowell Housing Authority invites proposals from qualified vendors interested in providing payroll services in accordance with the terms, conditions and specifications outlined in the Reques",
+      "bid_number": null,
+      "category": "Sun, The",
+      "trade": null,
+      "posted_date": "2026-12-03",
+      "due_date": null,
+      "url": "https://www.masspublicnotices.org/Details.aspx?ID=936513",
+      "source_url": "https://www.masspublicnotices.org/Search.aspx",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": "Sun, The",
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-17",
+      "closed_on": "2026-12-18"
     },
     {
       "town": "Lowell",
@@ -11638,7 +11806,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -11662,7 +11830,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -11806,7 +11974,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -11830,31 +11998,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "DCAMM",
-      "region": "Statewide agency",
-      "sector": "agency",
-      "state": "Massachusetts",
-      "source": "bid_express",
-      "kind": "open",
-      "title": "Quincy Justice Center, Quincy, MA. Trade Bids for the following Trade Categories: Masonry; Miscellaneous and Ornamental Iron; Waterproofing, Dampproofing and Caulking; Roofing and Flashing; Glass and Glazing; Tile; Acoustical Tile; Resilient Floors; Terrazzo; Painting; Fire Protection Sprinkler System; Plumbing; HVAC; Electrical. The Construction Manager is W.T. Rich Company. Please see the SSI Attachment: Confidentiality Agreement. This Form MUST be completed and submitted to DCAMM’s Bid Room at bidroom.dcamm@mass.gov for access to bid documents.",
-      "bid_number": "TRC1903 Trade RFB",
-      "category": "DCAMM",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-23T12:00:00-05:00",
-      "url": "https://www.bidexpress.com/solicitations/50098",
-      "source_url": "https://www.bidexpress.com/businesses/10279/home",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -11878,7 +12022,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -11902,7 +12046,31 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "closed_on": null
+    },
+    {
+      "town": "DCAMM",
+      "region": "Statewide agency",
+      "sector": "agency",
+      "state": "Massachusetts",
+      "source": "bid_express",
+      "kind": "open",
+      "title": "Quincy Justice Center, Quincy, MA. Trade Bids for the following Trade Categories: Masonry; Miscellaneous and Ornamental Iron; Waterproofing, Dampproofing and Caulking; Roofing and Flashing; Glass and Glazing; Tile; Acoustical Tile; Resilient Floors; Terrazzo; Painting; Fire Protection Sprinkler System; Plumbing; HVAC; Electrical. The Construction Manager is W.T. Rich Company. Please see the SSI Attachment: Confidentiality Agreement. This Form MUST be completed and submitted to DCAMM’s Bid Room at bidroom.dcamm@mass.gov for access to bid documents.",
+      "bid_number": "TRC1903 Trade RFB",
+      "category": "DCAMM",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2027-01-14T12:00:00-05:00",
+      "url": "https://www.bidexpress.com/solicitations/50098",
+      "source_url": "https://www.bidexpress.com/businesses/10279/home",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "open",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12070,7 +12238,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12094,7 +12262,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12118,7 +12286,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12142,7 +12310,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12166,7 +12334,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12190,7 +12358,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12454,7 +12622,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12608,54 +12776,6 @@
       "state": "Massachusetts",
       "source": "dcr",
       "kind": "open",
-      "title": "New Solar Lighting -Paddocks Pier",
-      "bid_number": "P26-3632-C1A",
-      "category": "Construction",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-17",
-      "url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement#P263632C1A",
-      "source_url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-11-05",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "DCR",
-      "region": "Statewide agency",
-      "sector": "agency",
-      "state": "Massachusetts",
-      "source": "dcr",
-      "kind": "open",
-      "title": "Project Shade - Lake Park",
-      "bid_number": "P26-3636-C9A",
-      "category": "Construction",
-      "trade": null,
-      "posted_date": null,
-      "due_date": "2026-12-17",
-      "url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement#P263636C9A",
-      "source_url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement",
-      "on_commbuys": "no",
-      "commbuys_url": null,
-      "paper": null,
-      "legal_notice_url": null,
-      "status": "open",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
-      "closed_on": null
-    },
-    {
-      "town": "DCR",
-      "region": "Statewide agency",
-      "sector": "agency",
-      "state": "Massachusetts",
-      "source": "dcr",
-      "kind": "open",
       "title": "Devine & Murphy Memorial Rink Improvements",
       "bid_number": "P26-3644-C2A",
       "category": "Construction",
@@ -12670,7 +12790,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12694,7 +12814,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12718,7 +12838,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12794,6 +12914,54 @@
       "closed_on": "2026-12-04"
     },
     {
+      "town": "DCR",
+      "region": "Statewide agency",
+      "sector": "agency",
+      "state": "Massachusetts",
+      "source": "dcr",
+      "kind": "open",
+      "title": "New Solar Lighting -Paddocks Pier",
+      "bid_number": "P26-3632-C1A",
+      "category": "Construction",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-17",
+      "url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement#P263632C1A",
+      "source_url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-12-18",
+      "closed_on": "2026-12-18"
+    },
+    {
+      "town": "DCR",
+      "region": "Statewide agency",
+      "sector": "agency",
+      "state": "Massachusetts",
+      "source": "dcr",
+      "kind": "open",
+      "title": "Project Shade - Lake Park",
+      "bid_number": "P26-3636-C9A",
+      "category": "Construction",
+      "trade": null,
+      "posted_date": null,
+      "due_date": "2026-12-17",
+      "url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement#P263636C9A",
+      "source_url": "https://www.mass.gov/info-details/dcr-contracts-and-procurement",
+      "on_commbuys": "no",
+      "commbuys_url": null,
+      "paper": null,
+      "legal_notice_url": null,
+      "status": "closed",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-18",
+      "closed_on": "2026-12-18"
+    },
+    {
       "town": "MAPC",
       "region": "Cities",
       "sector": "agency",
@@ -12814,7 +12982,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12838,7 +13006,7 @@
       "legal_notice_url": null,
       "status": "open",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": null
     },
     {
@@ -12910,7 +13078,7 @@
       "legal_notice_url": null,
       "status": "closed",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "closed_on": "2026-11-10"
     },
     {
