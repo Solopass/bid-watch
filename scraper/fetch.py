@@ -26,6 +26,10 @@ class FetchError(Exception):
         self.status = status
 
 
+class HumanCheck(FetchError):
+    """The host answered with a captcha, Cloudflare challenge, or similar check."""
+
+
 class RobotsDisallowed(FetchError):
     pass
 
@@ -105,11 +109,18 @@ class PoliteFetcher:
                 with self._opener_for(key).open(request, timeout=TIMEOUT) as response:
                     status = getattr(response, "status", 200)
                     final_url = response.geturl()
-                    content_type = response.headers.get("Content-Type", "")
+                    headers = response.headers
+                    content_type = headers.get("Content-Type", "")
                     body = response.read(MAX_BYTES + 1)
             except HTTPError as exc:
                 self._last[key] = time.monotonic()
-                detail = exc.read(500).decode("utf-8", "replace") if exc.fp else ""
+                detail_bytes = exc.read(8_000) if exc.fp else b""
+                detail = detail_bytes.decode("utf-8", "replace")
+                if _looks_like_human_check(exc.code, exc.headers, detail):
+                    raise HumanCheck(
+                        f"HTTP {exc.code} for {url} asked for a human check; not attempted",
+                        exc.code,
+                    ) from exc
                 raise FetchError(
                     f"HTTP {exc.code} for {url} {detail[:180]}".strip(), exc.code
                 ) from exc
@@ -121,6 +132,12 @@ class PoliteFetcher:
                 raise RobotsDisallowed(f"robots.txt disallows redirect target {final_url}")
             if len(body) > MAX_BYTES:
                 raise FetchError(f"response from {url} exceeded {MAX_BYTES} bytes")
+            decoded = _decode(body, content_type)
+            if _looks_like_human_check(status, headers, decoded):
+                raise HumanCheck(
+                    f"{url} asked for a human check; not attempted",
+                    status,
+                )
             if status >= 400:
                 raise FetchError(f"HTTP {status} for {url}", status)
             return status, body, content_type, final_url
@@ -195,6 +212,39 @@ class PoliteFetcher:
         if remaining > 0:
             print(f"waiting {remaining:.0f}s before the next request to {key}", flush=True)
             time.sleep(remaining)
+
+
+def _looks_like_human_check(status: int | None, headers, body: str) -> bool:
+    mitigated = ""
+    if headers is not None:
+        mitigated = str(headers.get("cf-mitigated") or headers.get("Cf-Mitigated") or "")
+    if mitigated.lower() == "challenge":
+        return True
+    if status not in (None, 200, 403, 503) and status < 400:
+        return False
+    return _body_is_challenge(body)
+
+
+def _body_is_challenge(body: str) -> bool:
+    import re
+
+    text = body or ""
+    match = re.search(r"(?is)<title>(.*?)</title>", text)
+    if match:
+        title = re.sub(r"\s+", " ", match.group(1)).strip().lower()
+        phrases = (
+            "just a moment",
+            "attention required",
+            "human verification",
+            "access denied",
+            "are you a robot",
+        )
+        if any(phrase in title for phrase in phrases):
+            return True
+    lowered = text[:4000].lower()
+    return "cf-browser-verification" in lowered or "challenge-platform" in lowered or (
+        "cdn-cgi/challenge" in lowered
+    )
 
 
 def _decode(body: bytes, content_type: str) -> str:

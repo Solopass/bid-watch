@@ -16,6 +16,15 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from scraper.dates import EASTERN, is_past, today_eastern
 
+# MSBA moved the capital-planning listing. Stored bids still carry the old
+# source_url, so a successful scrape of the new page has to close them.
+SOURCE_URL_ALIASES = {
+    "https://www.massschoolbuildings.org/building/CP_Information_Project_Info": (
+        "https://www.massschoolbuildings.org/projects/reporting-for-projects/"
+        "capital-planning-data-and-information-project-information/"
+    ),
+}
+
 FIELDS = (
     "town",
     "region",
@@ -132,7 +141,7 @@ def merge_bids(
         if id(record) in used:
             continue
         source = canonical_url(record.get("source_url") or "")
-        if source and source in successful_sources:
+        if source and _source_succeeded(source, successful_sources):
             kept = dict(record)
             if kept.get("status") != "closed":
                 kept["status"] = "closed"
@@ -141,6 +150,20 @@ def merge_bids(
         else:
             merged.append(_ordered(record))
     return merged
+
+
+def _source_succeeded(source: str, successful_sources: set[str]) -> bool:
+    if source in successful_sources:
+        return True
+    alias = SOURCE_URL_ALIASES.get(source) or SOURCE_URL_ALIASES.get(source.rstrip("/"))
+    if alias and canonical_url(alias) in successful_sources:
+        return True
+    for old, new in SOURCE_URL_ALIASES.items():
+        if canonical_url(new) == source and canonical_url(old) in successful_sources:
+            return True
+        if source.rstrip("/") == canonical_url(old).rstrip("/") and canonical_url(new) in successful_sources:
+            return True
+    return False
 
 
 def _dedupe_fresh(fresh: list[dict]) -> list[dict]:

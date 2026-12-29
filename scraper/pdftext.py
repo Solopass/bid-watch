@@ -43,10 +43,9 @@ def text_from_content(content: bytes) -> str:
 def _streams(data: bytes):
     for match in re.finditer(rb"stream\r?\n", data):
         start = match.end()
-        end = data.find(b"endstream", start)
-        if end < 0:
+        raw = _stream_bytes(data, match.start(), start)
+        if raw is None:
             continue
-        raw = data[start:end].rstrip(b"\r\n")
         if len(raw) > 200_000:
             continue
         try:
@@ -59,6 +58,34 @@ def _streams(data: bytes):
             continue
         if b"Tj" in raw or b"TJ" in raw:
             yield raw
+
+
+def _stream_bytes(data: bytes, keyword_at: int, start: int) -> bytes | None:
+    """Read one stream, preferring the dictionary /Length over a raw endstream scan.
+
+    Compressed MSBA page content can contain the bytes ``endstream``, so a
+    naive scan truncates the Flate stream and drops the last table rows.
+    """
+    length = _declared_length(data, keyword_at)
+    if length is not None:
+        raw = data[start : start + length]
+        if len(raw) == length:
+            return raw
+    end = data.find(b"endstream", start)
+    if end < 0:
+        return None
+    return data[start:end].rstrip(b"\r\n")
+
+
+def _declared_length(data: bytes, keyword_at: int) -> int | None:
+    window = data[max(0, keyword_at - 500) : keyword_at]
+    matches = list(re.finditer(rb"/Length\s+(\d+)(\s+\d+\s+R)?", window))
+    if not matches:
+        return None
+    last = matches[-1]
+    if last.group(2):
+        return None
+    return int(last.group(1))
 
 
 def _tokens(content: bytes):
