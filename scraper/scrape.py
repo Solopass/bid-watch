@@ -31,7 +31,7 @@ from scraper.legal import SEARCH_URL as LEGAL_SEARCH_URL
 from scraper.legal import LegalNoticeError, apply_notices, fetch_notices
 from scraper.places import town_regions_from_config
 from scraper.dates import EASTERN
-from scraper.fetch import DEFAULT_UA, FetchError, PoliteFetcher, RobotsDisallowed
+from scraper.fetch import DEFAULT_UA, FetchError, HumanCheck, PoliteFetcher, RobotsDisallowed
 from scraper.parsers.bidnet import ParseError as BidNetParseError
 from scraper.parsers.bidnet import parse_bidnet
 from scraper.parsers.civicplus import (
@@ -313,6 +313,14 @@ def _scrape_listed_source(source: dict, fetcher: PoliteFetcher, known: dict):
         found = scrape_source(source, fetcher, known)
         if source.get("_agenda_ok"):
             report["also_successful"] = [source["_agenda_ok"]]
+    except HumanCheck:
+        report["status"] = "skipped"
+        report["message"] = (
+            "Skipped: the page answered with a human check; not attempted. "
+            "Matching COMMBUYS rows are still collected."
+        )
+        print(f"SKIP {source['town']} ({source['type']}): {report['message']}", flush=True)
+        return report, []
     except (FetchError, RobotsDisallowed, *PARSE_ERRORS) as exc:
         report["status"] = "error"
         report["message"] = str(exc)
@@ -370,6 +378,7 @@ def _scrape_one_feed(feed, fetcher, known, town_regions, previous_feeds, now) ->
         "ok_url": None,
         "part": None,
         "error": None,
+        "skipped": None,
         "report": None,
         "legal": None,
     }
@@ -465,7 +474,14 @@ def _scrape_one_feed(feed, fetcher, known, town_regions, previous_feeds, now) ->
                 result["report"] = _feed_ok(now, "sam_gov", f"{message}; {len(found)} kept")
         else:
             raise FetchError(f"unknown feed type {kind!r}")
-    except (FetchError, RobotsDisallowed, SamError, *PARSE_ERRORS) as exc:
+    except RobotsDisallowed as exc:
+        if kind in ("mbta_current", "mbta_future"):
+            result["skipped"] = str(exc)
+            print(f"SKIP {agency} ({kind}): {exc}", flush=True)
+        else:
+            result["error"] = str(exc)
+            print(f"ERROR {agency} ({kind}): {exc}", flush=True)
+    except (FetchError, SamError, *PARSE_ERRORS) as exc:
         result["error"] = str(exc)
         print(f"ERROR {agency} ({kind}): {exc}", flush=True)
     except Exception as exc:
@@ -483,11 +499,15 @@ def _finish_feeds(results: list[dict], previous_feeds: dict, now):
     reports: dict[str, dict] = {}
     legal_notices = None
     grouped: dict[str, dict] = {
-        "bid_express": {"parts": [], "errors": []},
-        "mbta": {"parts": [], "errors": []},
+        "bid_express": {"parts": [], "errors": [], "skipped": []},
+        "mbta": {"parts": [], "errors": [], "skipped": []},
     }
     for result in results:
         kind = result["kind"]
+        if result.get("skipped"):
+            if kind in ("mbta_current", "mbta_future"):
+                grouped["mbta"]["skipped"].append(result["skipped"])
+            continue
         if result["error"]:
             _note_feed_error(
                 grouped,
@@ -514,9 +534,17 @@ def _finish_feeds(results: list[dict], previous_feeds: dict, now):
     for key in ("bid_express", "mbta"):
         parts = grouped[key]["parts"]
         errors = grouped[key]["errors"]
-        if not parts and not errors:
+        skipped = grouped[key]["skipped"]
+        if not parts and not errors and not skipped:
             continue
-        message = "; ".join(parts + errors)
+        if key == "mbta" and skipped and not errors:
+            bits = []
+            if parts:
+                bits.append("; ".join(parts))
+            bits.append("robots.txt disallows " + "; ".join(skipped))
+            reports[key] = _feed_skipped(previous_feeds, key, "; ".join(bits))
+            continue
+        message = "; ".join(parts + errors + skipped)
         if parts:
             report = _feed_ok(now, key, message)
             if errors:
@@ -536,8 +564,8 @@ def _scrape_msba(feed, fetcher, town_regions, prior: dict):
     if not pdf_url:
         raise FetchError("MSBA capital planning page had no estimated bid schedule")
     pdf_url = canonical_url(pdf_url).split("#", 1)[0]
-    if prior.get("pdf_url") == pdf_url and prior.get("status") == "ok":
-        return [], False, pdf_url, "Estimated bid schedule unchanged; PDF not downloaded"
+    # The current file is overwritten in place, so the URL can stay the same
+    # while the December schedule changes. Download it on every run.
     data, _final = fetcher.get_bytes(pdf_url)
     found = parse_bid_schedule(data, pdf_url, page_url, town_regions)
     return found, True, pdf_url, f"{len(found)} covered-town projects"
@@ -561,6 +589,9 @@ def _finish_mbta(items: list[dict], fetcher: PoliteFetcher, known: dict) -> None
             html = fetcher.get(item["url"])
         except RobotsDisallowed:
             print(f"detail skipped, robots.txt disallows {item['url']}", flush=True)
+            continue
+        except HumanCheck:
+            print(f"detail asked for a human check; not attempted ({item['url']})", flush=True)
             continue
         except FetchError as exc:
             print(f"detail failed {item['url']}: {exc}", flush=True)
@@ -593,6 +624,21 @@ def _feed_ok(now, key: str, message: str) -> dict:
         "message": message,
         "open_count": 0,
     }
+
+
+def _feed_skipped(previous_feeds: dict, key: str, message: str) -> dict:
+    prior = previous_feeds.get(key) or {}
+    report = {
+        "status": "skipped",
+        "label": FEED_LABELS.get(key, key),
+        "last_success": prior.get("last_success"),
+        "last_error": None,
+        "message": message,
+        "open_count": prior.get("open_count") or 0,
+    }
+    if prior.get("pdf_url"):
+        report["pdf_url"] = prior["pdf_url"]
+    return report
 
 
 def _feed_failed(previous_feeds: dict, now, key: str, message: str) -> dict:
@@ -708,6 +754,9 @@ def _planning_leads(source: dict, page_url: str, fetcher: PoliteFetcher):
     agenda_url = urlunsplit((parts.scheme, parts.netloc, "/AgendaCenter", "", ""))
     try:
         html = fetcher.get(agenda_url)
+    except HumanCheck:
+        print(f"agenda asked for a human check; not read ({source['town']})", flush=True)
+        return [], None
     except (FetchError, RobotsDisallowed) as exc:
         print(f"agenda skipped {source['town']}: {exc}", flush=True)
         return [], None
@@ -860,6 +909,9 @@ def _read_detail(fetcher: PoliteFetcher, url: str, enrich):
     except RobotsDisallowed as exc:
         print(f"detail skipped, robots.txt disallows {url}", flush=True)
         return None
+    except HumanCheck:
+        print(f"detail asked for a human check; not attempted ({url})", flush=True)
+        return None
     except FetchError as exc:
         print(f"detail failed {url}: {exc}", flush=True)
         return None
@@ -871,7 +923,7 @@ def _read_detail(fetcher: PoliteFetcher, url: str, enrich):
 
 def _reject_challenge(html: str, url: str) -> None:
     if _is_challenge(html):
-        raise FetchError(f"{url} asked for a human check; not attempted")
+        raise HumanCheck(f"{url} asked for a human check; not attempted")
 
 
 def _is_challenge(html: str) -> bool:
@@ -970,11 +1022,14 @@ def _town_status(town_order, reports, bids, previous_status, now, town_regions) 
                 "open_count": open_count,
             }
         else:
+            skip_message = "; ".join(
+                report["message"] or "Skipped" for report in skipped
+            ) or None
             entry = {
                 "status": "ok",
                 "last_success": _iso(now),
                 "last_error": None,
-                "message": None,
+                "message": skip_message,
                 "open_count": open_count,
             }
         entry["region"] = town_regions.get(town)

@@ -541,7 +541,7 @@
       "state": "Massachusetts",
       "type": "notices",
       "url": "https://www.keefetech.org/about-us/business-office",
-      "notes": "Finalsite business office. The notice link is the bid."
+      "notes": "Finalsite business office. The notice link is the bid. A human-check page is recorded as skipped; COMMBUYS rows are still collected."
     },
     {
       "town": "Lincoln-Sudbury",
@@ -568,7 +568,7 @@
       "state": "Massachusetts",
       "type": "notices",
       "url": "https://www.valleytech.k12.ma.us/about/district/invitationtobid/",
-      "notes": "Invitation to bid page."
+      "notes": "Invitation to bid page. A human-check page is recorded as skipped; COMMBUYS rows are still collected."
     },
     {
       "town": "Minuteman",
@@ -586,7 +586,7 @@
       "state": "Massachusetts",
       "type": "notices",
       "url": "https://www.ashland.k12.ma.us/departments/business-office/welcome/bid-notices",
-      "notes": "Ashland Public Schools bid notices."
+      "notes": "Ashland Public Schools bid notices. A human-check page is recorded as skipped; the town CivicPlus page and matching COMMBUYS rows are still collected."
     },
     {
       "town": "Milford",
@@ -595,7 +595,7 @@
       "state": "Massachusetts",
       "type": "notices",
       "url": "https://www.milfordpublicschools.com/departments/business-hr-office",
-      "notes": "Business office Bids panel. Addenda are skipped."
+      "notes": "Business office Bids panel. Addenda are skipped. A human-check page is recorded as skipped; the town CivicPlus page and matching COMMBUYS rows are still collected."
     },
     {
       "town": "Framingham",
@@ -699,28 +699,28 @@
       "type": "massdevelopment",
       "agency": "MassDevelopment",
       "url": "https://www.massdevelopment.com/rfps-and-rfqs/",
-      "notes": "Heading plus the following PDF. Includes Devens."
+      "notes": "Current page uses h3 postings, with PDF buttons in a following section. Older h5-plus-PDF pages still parse. A posting with no PDF stays on the listing page. Includes Devens."
     },
     {
       "id": "mbta_current",
       "type": "mbta_current",
       "agency": "MBTA",
       "url": "https://bc.mbta.com/business_center/bidding_solicitations/current_solicitations/",
-      "notes": "Current construction, CMAR, and design-build lists. Kept in full and tagged Statewide agency."
+      "notes": "Current construction, CMAR, and design-build lists. Kept in full and tagged Statewide agency. If robots.txt disallows the page, the feed is skipped and previous bids stay."
     },
     {
       "id": "mbta_future",
       "type": "mbta_future",
       "agency": "MBTA",
       "url": "https://bc.mbta.com/business_center/bidding_solicitations/future_solicitations/",
-      "notes": "Upcoming construction projects. kind upcoming so they stay off the open-bid list."
+      "notes": "Upcoming construction projects. kind upcoming so they stay off the open-bid list. If robots.txt disallows the page, the feed is skipped and previous bids stay."
     },
     {
       "id": "msba",
       "type": "msba",
       "agency": "MSBA",
-      "url": "https://www.massschoolbuildings.org/building/CP_Information_Project_Info",
-      "notes": "Monthly estimated bid schedule PDF. Covered towns only. The PDF is skipped when the link has not changed."
+      "url": "https://www.massschoolbuildings.org/projects/reporting-for-projects/capital-planning-data-and-information-project-information/",
+      "notes": "WordPress capital-planning page. Estimated Bid Schedule PDF, including the current Estimated_Bid_Dates.pdf link. Covered towns only. The PDF is downloaded every run because the file can be overwritten in place."
     },
     {
       "id": "massdot",

@@ -13,9 +13,16 @@ from scraper.invites import to_dashboard_bids
 from scraper.legal import apply_notices, parse_notice_page, _primary_town
 from scraper.pdftext import text_from_content
 from scraper.parsers.bidexpress import parse_bid_express
+from scraper.parsers.massdevelopment import ParseError as MassDevParseError
 from scraper.parsers.massdevelopment import parse_massdevelopment
 from scraper.parsers.mbta import parse_current_solicitations, parse_future_solicitations
-from scraper.parsers.msba import parse_bid_schedule_text
+from scraper.parsers.msba import ParseError as MsbaParseError
+from scraper.parsers.msba import (
+    iter_schedule_rows,
+    latest_bid_schedule_url,
+    parse_bid_schedule,
+    parse_bid_schedule_text,
+)
 from scraper.parsers.agencies import mapc_in_range, names_outside_place, parse_dcr, parse_mapc, parse_massdot
 from scraper.parsers.agendas import agenda_links, lead_lines
 from scraper.parsers.cities import parse_boston_bids, parse_boston_projects
@@ -27,8 +34,16 @@ from scraper.parsers.bidnet import parse_bidnet
 from scraper.parsers.civicplus import close_kind, enrich_civicplus_detail, parse_civicplus
 from scraper.parsers.documents import parse_document_page
 from scraper.parsers.wordpress import enrich_wordpress_post, parse_wordpress_list
-from scraper.robots import parse_robots
-from scraper.scrape import _finish_civicplus, _label_bids
+from scraper.robots import RobotsPolicy, parse_robots
+from scraper.fetch import FetchError, HumanCheck, PoliteFetcher, RobotsDisallowed
+from scraper.scrape import (
+    _finish_civicplus,
+    _finish_feeds,
+    _label_bids,
+    _scrape_listed_source,
+    _scrape_one_feed,
+    _town_status,
+)
 from scraper.store import canonical_url, merge_bids, new_open_bids
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -1177,6 +1192,457 @@ class CityAndSamTest(unittest.TestCase):
         self.assertEqual(len(lines), 2)
         self.assertTrue(any("commercial" in line.casefold() for line in lines))
         self.assertFalse(agenda_links("<p>No files</p>", "https://example.gov/AgendaCenter"))
+
+
+MASSDEV_PAGE = "https://www.massdevelopment.com/rfps-and-rfqs/"
+MSBA_PAGE = (
+    "https://www.massschoolbuildings.org/projects/reporting-for-projects/"
+    "capital-planning-data-and-information-project-information/"
+)
+MSBA_OLD = "https://www.massschoolbuildings.org/building/CP_Information_Project_Info"
+MBTA_CURRENT = "https://bc.mbta.com/business_center/bidding_solicitations/current_solicitations/"
+MBTA_FUTURE = "https://bc.mbta.com/business_center/bidding_solicitations/future_solicitations/"
+CHALLENGE_HTML = (
+    "<!DOCTYPE html><html><head><title>Just a moment...</title></head>"
+    "<body>challenge</body></html>"
+)
+SKIP_MESSAGE = (
+    "Skipped: the page answered with a human check; not attempted. "
+    "Matching COMMBUYS rows are still collected."
+)
+
+
+class MassDevelopmentLayoutTest(unittest.TestCase):
+    def test_current_h3_layout_keeps_four_postings(self):
+        html = (ROOT / "tests" / "fixtures" / "massdevelopment-rfps.html").read_text(encoding="utf-8")
+        rows = parse_massdevelopment(html, MASSDEV_PAGE)
+        self.assertEqual(len(rows), 4)
+        abatement, carriage, house, pace = rows
+        self.assertIn("Abatement of Buildings P-3", abatement["title"])
+        self.assertEqual(abatement["bid_number"], "26-023")
+        self.assertEqual(abatement["due"], "2027-01-14T14:00:00-05:00")
+        self.assertEqual(abatement["url"], MASSDEV_PAGE + "#26-023")
+        self.assertNotIn("mailto:", abatement["url"])
+        self.assertTrue(carriage["url"].endswith("/assets/document/RFP/RFP_Carriage_Drive_2026.12.08.pdf"))
+        self.assertIsNone(carriage["due"])
+        self.assertTrue(
+            house["url"].endswith("/assets/document/RFP/Specialized_Services_House_Doctor_RFQ_FINAL_11-24-26.pdf")
+        )
+        self.assertNotIn("ADDENDUM", house["url"].upper())
+        self.assertEqual(house["due"], "2027-01-15T17:00:00-05:00")
+        self.assertTrue(pace["url"].endswith("/assets/document/pace-massachusetts/Pace_RFI-5-2022.pdf"))
+        self.assertIsNone(pace["due"])
+
+    def test_legacy_h5_layout_still_pairs_the_pdf(self):
+        html = """
+        <h5>NOTICE TO BID: Gas path, Devens, MA MassDevelopment Project No. 26-021</h5>
+        <a href="https://www.massdevelopment.com/assets/document/RFP/Legal_Notice_26-021_FINAL.pdf">More information</a>
+        <h5>Capital providers for PACE</h5>
+        <p>Responses are due January 15, 2027.</p>
+        <a href="/assets/pace.pdf">More information</a>
+        """
+        rows = parse_massdevelopment(html, MASSDEV_PAGE)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0]["bid_number"], "26-021")
+        self.assertTrue(rows[0]["url"].endswith("Legal_Notice_26-021_FINAL.pdf"))
+        self.assertEqual(rows[1]["due"], "2027-01-15")
+
+    def test_addendum_is_not_the_primary_pdf_and_missing_pdf_keeps_the_listing(self):
+        html = """
+        <main class="page-content">
+          <h1>RFPs and RFQs</h1>
+          <h4>Request for Proposals</h4>
+          <section class="text container"><h3>Roof replacement, Devens</h3>
+            <p>A pre-bid conference will be held on January 2, 2027. Questions are due January 8, 2027.
+            Work must be fully complete no later than June 30, 2027.
+            Bids are due no later than 2:00 PM on Thursday, January 14, 2027.</p>
+          </section>
+          <section class="buttons container">
+            <a href="/assets/document/RFP/ADDENDUM_NO._1_.pdf">Addendum</a>
+            <a href="/assets/document/RFP/Roof_IFB.pdf">View IFB</a>
+            <a href="mailto:bids@example.com">Email</a>
+          </section>
+          <section class="text container"><h3>Planning study with no file</h3>
+            <p>Documents will be available beginning December 23, 2026.
+            Register at the linked form.</p>
+            <a href="https://docs.google.com/forms/d/e/example/viewform">please complete the linked form</a>
+          </section>
+        </main>
+        """
+        rows = parse_massdevelopment(html, MASSDEV_PAGE)
+        self.assertEqual(len(rows), 2)
+        self.assertTrue(rows[0]["url"].endswith("/assets/document/RFP/Roof_IFB.pdf"))
+        self.assertEqual(rows[0]["due"], "2027-01-14T14:00:00-05:00")
+        self.assertEqual(rows[1]["url"], MASSDEV_PAGE + "#planning-study-with-no-file")
+        self.assertIsNone(rows[1]["due"])
+
+    def test_unrecognized_page_raises_and_explicit_empty_list_does_not(self):
+        with self.assertRaises(MassDevParseError):
+            parse_massdevelopment("<html><body>Welcome</body></html>", MASSDEV_PAGE)
+        empty = parse_massdevelopment(
+            '<main class="page-content"><p>There are currently no open solicitations.</p></main>',
+            MASSDEV_PAGE,
+        )
+        self.assertEqual(empty, [])
+
+
+class MsbaScheduleTest(unittest.TestCase):
+    def test_current_and_legacy_pdf_links(self):
+        current = (ROOT / "tests" / "fixtures" / "msba-current-links.html").read_text(encoding="utf-8")
+        legacy = (ROOT / "tests" / "fixtures" / "msba-legacy-links.html").read_text(encoding="utf-8")
+        self.assertEqual(
+            latest_bid_schedule_url(current, MSBA_PAGE),
+            "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated_Bid_Dates.pdf",
+        )
+        self.assertTrue(
+            latest_bid_schedule_url(legacy, MSBA_OLD).endswith("Estimated_Bid_Dates_August_2026.pdf")
+        )
+        self.assertIsNone(latest_bid_schedule_url("<a href='/other.pdf'>Other</a>", MSBA_PAGE))
+
+    def test_current_schedule_reads_all_37_rows_and_covered_towns(self):
+        text = (ROOT / "tests" / "fixtures" / "msba-estimated-bid-dates.txt").read_text(encoding="utf-8")
+        rows = list(iter_schedule_rows(text))
+        self.assertEqual(len(rows), 37)
+        districts = [row["district"] for row in rows]
+        self.assertIn("Wrentham", districts)
+        self.assertIn("Chicopee", districts)
+        self.assertIn("Franklin County", districts)
+        self.assertIn("Needham", districts)
+        self.assertEqual(next(row["school"] for row in rows if row["district"] == "Somerville"), "K-8")
+        canton = next(row for row in rows if row["district"] == "Canton")
+        self.assertIn("August 2026", canton["notes"])
+        found = parse_bid_schedule_text(text, "https://example/schedule.pdf", MSBA_PAGE, town_regions_from_config())
+        by_town = {row["town"]: row for row in found}
+        self.assertEqual(
+            set(by_town),
+            {
+                "Canton",
+                "Stoughton",
+                "North Attleborough",
+                "Lexington",
+                "Littleton",
+                "Marlborough",
+                "Wrentham",
+                "Needham",
+                "Somerville",
+            },
+        )
+        self.assertEqual(by_town["Wrentham"]["due"], "2027-08-10")
+        self.assertEqual(by_town["Needham"]["due"], "2028-02-07")
+        self.assertEqual(by_town["Somerville"]["due"], "2028-10-31")
+        self.assertEqual(by_town["Marlborough"]["bid_number"], "MSBA Marlborough ES 950 New")
+        self.assertEqual(by_town["Needham"]["bid_number"], "MSBA Needham MS 1335 Add/Reno")
+        self.assertEqual(by_town["Somerville"]["kind"], "upcoming")
+
+    def test_zero_readable_rows_raise_and_zero_covered_matches_do_not(self):
+        with self.assertRaises(MsbaParseError):
+            parse_bid_schedule(b"%PDF-1.4\n", "https://example/schedule.pdf", MSBA_PAGE, {})
+        text = "LynnES100New$ 10.0Mon 1/4/27Tue 2/2/27$ 8.0NTP targeted: February 2027"
+        rows = parse_bid_schedule_text(text, "https://example/schedule.pdf", MSBA_PAGE, {"Needham": "Next ring"})
+        self.assertEqual(rows, [])
+
+    def test_old_msba_source_url_still_closes_when_the_new_page_succeeds(self):
+        previous = [{
+            "town": "Marlborough",
+            "title": "Marlborough elementary school — new (MSBA estimated bid)",
+            "bid_number": "MSBA Marlborough ES 950 New",
+            "url": "https://www.massschoolbuildings.org/old.pdf#Marlborough-ES-950-New",
+            "source_url": MSBA_OLD,
+            "due_date": "2027-08-02",
+            "status": "open",
+            "kind": "upcoming",
+            "source": "msba",
+        }]
+        closed = merge_bids(previous, [], {canonical_url(MSBA_PAGE)}, NOW)
+        self.assertEqual(closed[0]["status"], "closed")
+        kept = merge_bids(previous, [], set(), NOW)
+        self.assertEqual(kept[0]["status"], "open")
+        fresh = [{
+            "town": "Marlborough",
+            "title": "Marlborough elementary school — new (MSBA estimated bid)",
+            "bid_number": "MSBA Marlborough ES 950 New",
+            "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated_Bid_Dates.pdf#Marlborough-ES-950-New",
+            "source_url": MSBA_PAGE,
+            "due": "2027-08-02",
+            "kind": "upcoming",
+            "source": "msba",
+        }]
+        merged = merge_bids(previous, fresh, {canonical_url(MSBA_PAGE)}, NOW)
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["status"], "open")
+        self.assertEqual(merged[0]["bid_number"], "MSBA Marlborough ES 950 New")
+
+
+class _ScriptedFetcher:
+    def __init__(self, pages=None, errors=None):
+        self.pages = pages or {}
+        self.errors = errors or {}
+        self.calls = []
+
+    def get(self, url):
+        self.calls.append(url)
+        if url in self.errors:
+            raise self.errors[url]
+        return self.pages[url]
+
+    def get_bytes(self, url):
+        self.calls.append(url)
+        if url in self.errors:
+            raise self.errors[url]
+        return self.pages[url], url
+
+
+class SkipStatusTest(unittest.TestCase):
+    def test_mbta_allowed_pages_report_ok(self):
+        current = """
+        <h4>Current Construction Contract Bid Solicitations</h4>
+        <ul><!--contract_nbr: F79CN01--><li><a href="/business_center/bidding_solicitations/design_and_construction/construction_bid/?cbid=7507">South Station Crew Base, Boston, MA</a></li></ul>
+        <h4>Awarded MBTA Contracts</h4>
+        <ul><li><a href="/awarded/">View awarded</a></li></ul>
+        """
+        future = """
+        <table>
+          <tr><th>Title</th><th>Contract Number</th><th>Adv. Date</th><th>Bid Date</th><th>Type of work</th><th>Engineer's Estimate</th></tr>
+          <tr><td>Haverhill Layover Building Demolition</td><td>F64CN01</td><td>11/04/2026</td><td>12/03/2026</td><td>Demolition</td><td>$560,000</td></tr>
+        </table>
+        """
+        fetcher = _ScriptedFetcher({MBTA_CURRENT: current, MBTA_FUTURE: future})
+        known = {
+            canonical_url("https://bc.mbta.com/business_center/bidding_solicitations/design_and_construction/construction_bid/?cbid=7507"): {
+                "due_date": "2027-01-07",
+                "bid_number": "F79CN01",
+            }
+        }
+        results = [
+            _scrape_one_feed({"type": "mbta_current", "url": MBTA_CURRENT, "agency": "MBTA"}, fetcher, known, {}, {}, NOW),
+            _scrape_one_feed({"type": "mbta_future", "url": MBTA_FUTURE, "agency": "MBTA"}, fetcher, {}, {}, {}, NOW),
+        ]
+        items, ok_sources, reports, _legal = _finish_feeds(results, {}, NOW)
+        self.assertEqual(reports["mbta"]["status"], "ok")
+        self.assertEqual(len(items), 2)
+        self.assertIn(canonical_url(MBTA_CURRENT), ok_sources)
+        self.assertIn(canonical_url(MBTA_FUTURE), ok_sources)
+
+    def test_mbta_robots_skip_full_partial_and_mixed_error(self):
+        previous = {"mbta": {"last_success": "2026-12-27T12:08:51-05:00", "open_count": 14}}
+        blocked = RobotsDisallowed(f"robots.txt disallows {MBTA_CURRENT}")
+        blocked_future = RobotsDisallowed(f"robots.txt disallows {MBTA_FUTURE}")
+        both = [
+            _scrape_one_feed(
+                {"type": "mbta_current", "url": MBTA_CURRENT, "agency": "MBTA"},
+                _ScriptedFetcher(errors={MBTA_CURRENT: blocked}),
+                {}, {}, {}, NOW,
+            ),
+            _scrape_one_feed(
+                {"type": "mbta_future", "url": MBTA_FUTURE, "agency": "MBTA"},
+                _ScriptedFetcher(errors={MBTA_FUTURE: blocked_future}),
+                {}, {}, {}, NOW,
+            ),
+        ]
+        items, ok_sources, reports, _legal = _finish_feeds(both, previous, NOW)
+        self.assertEqual(items, [])
+        self.assertEqual(ok_sources, set())
+        self.assertEqual(reports["mbta"]["status"], "skipped")
+        self.assertEqual(reports["mbta"]["last_success"], previous["mbta"]["last_success"])
+        self.assertIn(MBTA_CURRENT, reports["mbta"]["message"])
+        self.assertIn(MBTA_FUTURE, reports["mbta"]["message"])
+
+        future_html = """
+        <table>
+          <tr><th>Title</th><th>Contract Number</th><th>Adv. Date</th><th>Bid Date</th><th>Type of work</th><th>Engineer's Estimate</th></tr>
+          <tr><td>Haverhill Layover Building Demolition</td><td>F64CN01</td><td>11/04/2026</td><td>12/03/2026</td><td>Demolition</td><td>$560,000</td></tr>
+        </table>
+        """
+        partial = [
+            _scrape_one_feed(
+                {"type": "mbta_current", "url": MBTA_CURRENT, "agency": "MBTA"},
+                _ScriptedFetcher(errors={MBTA_CURRENT: blocked}),
+                {}, {}, {}, NOW,
+            ),
+            _scrape_one_feed(
+                {"type": "mbta_future", "url": MBTA_FUTURE, "agency": "MBTA"},
+                _ScriptedFetcher({MBTA_FUTURE: future_html}),
+                {}, {}, {}, NOW,
+            ),
+        ]
+        items, ok_sources, reports, _legal = _finish_feeds(partial, previous, NOW)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(reports["mbta"]["status"], "skipped")
+        self.assertIn("upcoming", reports["mbta"]["message"])
+        self.assertIn(MBTA_CURRENT, reports["mbta"]["message"])
+        self.assertNotIn(canonical_url(MBTA_CURRENT), ok_sources)
+        self.assertIn(canonical_url(MBTA_FUTURE), ok_sources)
+
+        mixed = [
+            _scrape_one_feed(
+                {"type": "mbta_current", "url": MBTA_CURRENT, "agency": "MBTA"},
+                _ScriptedFetcher(errors={MBTA_CURRENT: blocked}),
+                {}, {}, {}, NOW,
+            ),
+            _scrape_one_feed(
+                {"type": "mbta_future", "url": MBTA_FUTURE, "agency": "MBTA"},
+                _ScriptedFetcher(errors={MBTA_FUTURE: FetchError("HTTP 500 for future", 500)}),
+                {}, {}, {}, NOW,
+            ),
+        ]
+        _items, ok_sources, reports, _legal = _finish_feeds(mixed, previous, NOW)
+        self.assertEqual(reports["mbta"]["status"], "error")
+        self.assertEqual(ok_sources, set())
+
+        kept = merge_bids(
+            [{
+                "town": "MBTA",
+                "title": "Haverhill Layover Building Demolition, Haverhill, MA",
+                "url": "https://bc.mbta.com/business_center/bidding_solicitations/design_and_construction/construction_bid/?cbid=7511",
+                "source_url": MBTA_CURRENT,
+                "status": "open",
+                "due_date": "2027-01-07",
+            }],
+            [],
+            set(),
+            NOW,
+        )
+        self.assertEqual(kept[0]["status"], "open")
+
+    def test_human_check_fetch_and_ordinary_http_errors(self):
+        fetcher = PoliteFetcher()
+        host = "school.example"
+        fetcher._robots[host] = RobotsPolicy.allow_everything()
+        fetcher._delay[host] = 0
+        fetcher._last[host] = None
+        fetcher._openers[host] = _ChallengeOpener(403, CHALLENGE_HTML, {"cf-mitigated": "challenge"})
+        with self.assertRaises(HumanCheck):
+            fetcher.get("https://school.example/bids")
+        fetcher._openers[host] = _ChallengeOpener(503, CHALLENGE_HTML, {})
+        with self.assertRaises(HumanCheck):
+            fetcher.get("https://school.example/bids")
+        fetcher._openers[host] = _OkChallengeOpener(CHALLENGE_HTML)
+        with self.assertRaises(HumanCheck):
+            fetcher.get("https://school.example/bids")
+        fetcher._openers[host] = _ChallengeOpener(403, "<html><title>Forbidden</title></html>", {})
+        with self.assertRaises(FetchError) as raised:
+            fetcher.get("https://school.example/bids")
+        self.assertNotIsInstance(raised.exception, HumanCheck)
+        self.assertEqual(raised.exception.status, 403)
+
+    def test_school_skip_aggregation_and_previous_bids(self):
+        school = {
+            "town": "Keefe Tech",
+            "type": "notices",
+            "url": "https://www.keefetech.org/about-us/business-office",
+        }
+        report, found = _scrape_listed_source(
+            school,
+            _ScriptedFetcher(errors={school["url"]: HumanCheck("challenge", 403)}),
+            {},
+        )
+        self.assertEqual(found, [])
+        self.assertEqual(report["status"], "skipped")
+        self.assertEqual(report["message"], SKIP_MESSAGE)
+
+        ordinary, _found = _scrape_listed_source(
+            school,
+            _ScriptedFetcher(errors={school["url"]: FetchError("HTTP 403 for school", 403)}),
+            {},
+        )
+        self.assertEqual(ordinary["status"], "error")
+
+        towns = _town_status(
+            ["Keefe Tech", "Ashland", "Cambridge"],
+            [
+                report,
+                {
+                    "town": "Ashland",
+                    "type": "civicplus",
+                    "url": "https://www.ashlandmass.com/bids.aspx",
+                    "status": "ok",
+                    "count": 0,
+                    "message": None,
+                },
+                {
+                    "town": "Ashland",
+                    "type": "notices",
+                    "url": "https://www.ashland.k12.ma.us/departments/business-office/welcome/bid-notices",
+                    "status": "skipped",
+                    "count": 0,
+                    "message": SKIP_MESSAGE,
+                },
+                {
+                    "town": "Cambridge",
+                    "type": "skipped",
+                    "url": "https://www.cambridgema.gov/Departments/Purchasing/currentbidlist",
+                    "status": "skipped",
+                    "count": 0,
+                    "message": "Skipped: the current bid list answered with a human check.",
+                },
+            ],
+            [],
+            {"towns": {"Keefe Tech": {"last_success": "2026-11-30T18:46:27-05:00"}}},
+            NOW,
+            {"Keefe Tech": "MetroWest core", "Ashland": "MetroWest core", "Cambridge": "Cities"},
+        )
+        self.assertEqual(towns["Keefe Tech"]["status"], "skipped")
+        self.assertEqual(towns["Keefe Tech"]["last_success"], "2026-11-30T18:46:27-05:00")
+        self.assertEqual(towns["Ashland"]["status"], "ok")
+        self.assertIn("human check", towns["Ashland"]["message"])
+        self.assertEqual(towns["Ashland"]["sources"][1]["status"], "skipped")
+        self.assertEqual(towns["Cambridge"]["status"], "skipped")
+
+        previous = [{
+            "town": "Keefe Tech",
+            "title": "Roof",
+            "url": "https://www.keefetech.org/roof.pdf",
+            "source_url": school["url"],
+            "status": "open",
+            "due_date": "2027-02-01",
+        }]
+        kept = merge_bids(previous, [], set(), NOW)
+        self.assertEqual(kept[0]["status"], "open")
+
+
+class _ChallengeOpener:
+    def __init__(self, code, body, headers):
+        self.code = code
+        self.body = body
+        self.headers = headers
+
+    def open(self, request, timeout=None):
+        from email.message import Message
+        from io import BytesIO
+        from urllib.error import HTTPError
+
+        hdrs = Message()
+        for key, value in self.headers.items():
+            hdrs[key] = value
+        raise HTTPError(request.full_url, self.code, "challenge", hdrs, BytesIO(self.body.encode("utf-8")))
+
+
+class _OkChallengeOpener:
+    def __init__(self, body):
+        self.body = body
+
+    def open(self, request, timeout=None):
+        return _OkChallengeResponse(self.body)
+
+
+class _OkChallengeResponse:
+    status = 200
+    headers = {"Content-Type": "text/html; charset=utf-8"}
+
+    def __init__(self, body):
+        self.body = body
+
+    def geturl(self):
+        return "https://school.example/bids"
+
+    def read(self, _n):
+        return self.body.encode("utf-8")
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_args):
+        return False
 
 
 if __name__ == "__main__":
