@@ -14,7 +14,7 @@ For each posting: town, region, state, sector, source, kind (`open` or `upcoming
 
 Different hosts are fetched together, up to 8 at a time. The wait between requests to the same host stays at least 10 seconds.
 
-`data/status.json` records each town as `ok` or `error`, plus the time of the last successful scrape. The dashboard shows that as **Last updated** in America/New_York.
+`data/status.json` records each town as `ok` or `error`, plus the time of the last successful scrape. The dashboard shows that as **Last updated** in America/New_York. A source marked `skipped` (human check, missing SAM.gov key, or robots-disallowed) is not treated as broken.
 
 ## Turn on GitHub Pages
 
@@ -30,7 +30,7 @@ The site is the files at the root of `main` (`index.html` and `data/`). GitHub d
 The scraper is [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml). It runs on a schedule and when someone starts it by hand. It does not run on push or on a pull request.
 
 1. Open the **Actions** tab. If GitHub asks you to enable workflows, allow them.
-2. Open **Settings → Actions → General**. Under **Workflow permissions**, choose **Read and write permissions**. The daily job commits `data/bids.json` and `data/status.json` only when those files change, and it opens a GitHub issue when it finds new open bids. Both need the workflow token to write. No other secret is used.
+2. Open **Settings → Actions → General**. Under **Workflow permissions**, choose **Read and write permissions**. The daily job commits `data/bids.json`, `data/status.json`, and `data/health_state.json` only when those files change, and it opens a GitHub issue when it finds new open bids. Both need the workflow token to write. No other secret is used.
 3. The schedule is `0 11 * * *` UTC, which is 7:00am Eastern Daylight Time and 6:00am Eastern Standard Time. GitHub may start a scheduled run later than that. It still runs once a day.
 
 **Refresh now** on the dashboard opens the workflow page:
@@ -40,6 +40,8 @@ The scraper is [`.github/workflows/scrape.yml`](.github/workflows/scrape.yml). I
 Choose **Run workflow**. That is the manual run. It does not add a second schedule.
 
 When a run finds new open bids, it opens (or comments on) a GitHub issue titled `New bids YYYY-MM-DD`. The issue lists each bid as a link with its due date, so the repository owner gets GitHub's notification email. No issue is opened when nothing is new.
+
+After the scrape writes `data/status.json`, the same workflow checks source health. COMMBUYS, the Central Register, each statewide feed, each town, and each town `sources[]` entry are broken only when status is `error`. If any of those have been in error for 3 or more days, it opens one issue titled `Bid Watch: sources broken 3+ days` with the `source-health` label, or updates that open issue's body. The body is a table of source, broken-since time in ET, days broken, and the last error (HTML stripped). The issue stays open while any source is still `error`, and it is closed with a short comment when every source is ok or skipped again. Failures talking to GitHub are logged and do not fail the scrape. This alert does not open or comment on new-bid issues.
 
 ## How a town is read
 
